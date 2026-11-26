@@ -1,8 +1,13 @@
 import axios from 'axios';
 
+// const api = axios.create({
+//   baseURL: 'http://localhost:3001/api',
+// });
+
 const api = axios.create({
-  baseURL: 'http://localhost:3001/api',
+  baseURL: 'https://job-finder-web-app-o858.onrender.com/api',
 });
+
 
 export const getJobs = async (page = 1, limit = 12, filters = {}) => {
   try {
