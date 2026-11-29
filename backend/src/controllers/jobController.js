@@ -26,7 +26,7 @@ const getJobs = async (req, res) => {
 
     // Sort newest scraped/updated first
     const jobs = await Job.find(query)
-      .sort({ last_seen: -1 })
+      .sort({ posted_at: -1, scraped_at: -1 })
       .skip(skip)
       .limit(limit);
 
