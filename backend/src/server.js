@@ -10,7 +10,7 @@ const app = express();
 const cors = require('cors');
 
 // Allow requests from your Vercel frontend
-const allowedOrigins = ['http://localhost:5173', 'https://job-finder-web-app-five.vercel.app/'];
+const allowedOrigins = ['http://localhost:5173', 'https://job-finder-web-app-five.vercel.app'];
 
 app.use(cors({
   origin: function (origin, callback) {
